@@ -6,17 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/sunholdshen/multi-app</link>
     <language>zh-CN</language>
     <item>
-      <title>MultiApp 0.1.0-beta.6</title>
-      <pubDate>Sat, 14 Nov 2026 08:09:59 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>0.1.0-beta.6</sparkle:shortVersionString>
+      <title>MultiApp 0.2.0-beta.1</title>
+      <pubDate>Sat, 19 Dec 2026 07:47:54 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.2.0-beta.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description>新增「链接打开方式」：浏览器唤起飞书时，可每次选择原版或副本，也可设置默认飞书。支持粘贴链接临时选择其他实例，提供恢复原打开方式。登录授权及未知链接始终询问。已有飞书副本无需重建或重新登录；更新后在左侧「链接打开方式」点击「启用链接选择」即可使用。
+      <description>新增 Codex 和 DeepSeek Harness 多开（试用）。个人和工作账号可同时打开，分别使用独立配置，程序坞支持自定义数字序号。副本运行时可点击图标切换。完全退出后请从 MultiApp 重新打开，固定图标直接启动可能打开原账号。显示序号需要原版与个人目录位于同一 APFS 卷。已有飞书副本无需重建。
 </description>
-      <enclosure url="https://github.com/sunholdshen/multi-app/releases/download/v0.1.0-beta.6/MultiApp-0.1.0-beta.6-arm64.zip" length="2635032" type="application/octet-stream" sparkle:edSignature="zU6ueaVtlHhpC0RuAmrbwK/HSwuvTT/uvEGBE0jO6WulNhMWANyt3zpFap6R7QX//7SYQKMO5XIKs5wCgrr5Bg=="></enclosure>
+      <enclosure url="https://github.com/sunholdshen/multi-app/releases/download/v0.2.0-beta.1/MultiApp-0.2.0-beta.1-arm64.zip" length="2821524" type="application/octet-stream" sparkle:edSignature="l1kmFt5x2Ew75ReqjQVYB9oyEkF253PExROaif1Ks9UCEmPzkVYM6e0V7+2kzPsAy2OSE+9JgFoGA/pEN0u7BA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: L2KQe/aYNOKcRedKPo0Ha+TnckQz9PhgzlGRyUEKyuziaJR5hGnkoFACdzQLCOk4rk5P2QbaQyUFKuJFtxIFBg==
-length: 1562
+edSignature: AC+a2sCqMRzhvvIQyGPbVQuEdBR3FJYpcOVDXCa5q5rEhLglNxeeeh+QNgf6E8tO2vZlFHsQ8dYGriIml2atBA==
+length: 1579
 -->
