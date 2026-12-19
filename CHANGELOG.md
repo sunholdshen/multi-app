@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0-beta.2
+
+- 从 MultiApp 启动带序号的 Codex 或 DeepSeek Harness 副本前，管理器会检查图标内容，自动恢复丢失或被替换的图标。升级后首次启动时会刷新一次旧版图标缓存。
+- 当 Codex 自选 Dock 图标可能覆盖序号时，对应副本卡片会提示如何恢复默认 ChatGPT 图标。MultiApp 只读检查该设置，运行中的客户端仍可自行切换图标。
+
 ## 0.2.0-beta.1
 
 - 新增 Codex 与 DeepSeek Harness 多开试用。原版与副本可以同时运行，每个副本使用独立的配置和会话目录。

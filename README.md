@@ -1,12 +1,16 @@
 # MultiApp
 
-**在一台 Mac 上同时使用工作和个人账号。** MultiApp 支持飞书，并新增 Codex 和 DeepSeek Harness 多开试用。
+**在一台 Mac 上同时使用工作和个人账号。** MultiApp 支持飞书多开，也可试用 Codex 和 DeepSeek Harness 多开。
 
 本仓库只提供安装包、使用说明、更新记录和问题反馈，**不提供应用源码**。源码与开发历史由作者私有维护。
 
 [下载安装包](https://github.com/sunholdshen/multi-app/releases) · [首次打开图文指南](docs/first-launch.md) · [应用内更新](docs/updates.md) · [链接打开方式](docs/links.md) · [使用与维护](docs/usage.md) · [更新记录](CHANGELOG.md) · [反馈问题](https://github.com/sunholdshen/multi-app/issues)
 
-**[0.2.0-beta.1](https://github.com/sunholdshen/multi-app/releases/tag/v0.2.0-beta.1) 新增 Codex 和 DeepSeek Harness 支持。** 让原版继续使用工作账号，给个人副本加上紫色 2，在两个窗口之间直接切换。每个副本单独保存配置和会话，程序坞里只占一个运行图标。
+**[0.2.0-beta.2](https://github.com/sunholdshen/multi-app/releases/tag/v0.2.0-beta.2) 修复程序坞序号丢失问题。** 从 MultiApp 启动带序号的 Codex 或 DeepSeek Harness 副本时，管理器会在启动前检查图标，自动恢复丢失或被替换的图标。
+
+运行中的客户端仍可能自行更换图标。如果 Codex 副本卡片提示自选 Dock 图标冲突，请在该副本的「设置 → 外观 → 高级 → Dock 图标」中选回默认 ChatGPT 图标，彻底退出该副本后从 MultiApp 重新打开。管理器只读检查这项偏好。[查看恢复序号的步骤](docs/usage.md#程序坞序号消失了怎么办)
+
+从 [0.2.0-beta.1](https://github.com/sunholdshen/multi-app/releases/tag/v0.2.0-beta.1) 起，可让 Codex 或 DeepSeek Harness 原版继续使用工作账号，给个人副本加上紫色 2，在两个窗口之间直接切换。每个副本单独保存配置和会话，程序坞里只占一个运行图标。
 
 **这两款应用的副本完全退出后，请从 MultiApp 重新打开。** 运行时可以点击程序坞图标切换窗口。请勿固定副本图标作为启动入口，否则可能打开原账号。详见 [个人和工作账号的设置方法](docs/usage.md#codex-和-deepseek-harness)。
 
@@ -49,7 +53,7 @@ Releases 自动生成的 **Source code (zip/tar.gz)** 仅包含本仓库的说�
 - 移除受管副本时保留独立数据目录。
 - 原版与识别到的外部副本支持启动与查看。
 
-新建副本时可直接设置序号。**Codex 和 DeepSeek Harness** 可在「… → 名称与图标…」中调整，退出副本再从 MultiApp 启动即可生效。带序号的图标要求原版应用和用户主目录位于同一 APFS 卷。无法创建时可关闭序号继续使用。
+新建副本时可直接设置序号。**Codex 和 DeepSeek Harness** 可在「… → 名称与图标…」中调整，退出副本再从 MultiApp 启动时会应用新设置。带序号的图标要求原版应用和用户主目录位于同一 APFS 卷。无法创建时可关闭序号继续使用。
 
 **已有飞书副本** 请先退出，再选择「… → 图标与序号…」。旧版副本不会自动改图标，关闭序号可恢复原图标。0.1.0-beta.3 用户可保持原序号重新应用一次以去除多余底板。详见 [图标与序号说明](docs/usage.md#图标与序号)。
 
