@@ -4,7 +4,7 @@
 
 ## 第一次升级
 
-beta.4 及更早版本没有内置更新器，需要到 [GitHub Releases](https://github.com/sunholdshen/multi-app/releases) 下载一次 beta.5 或更新版本，退出 MultiApp 后将新版拖入「应用程序」并替换。已有副本、数字图标设置及账号文件会保留。
+0.1.0-beta.4 及更早版本没有内置更新器，需要到 [GitHub Releases](https://github.com/sunholdshen/multi-app/releases) 下载一次当前预览版，退出 MultiApp 后将新版拖入「应用程序」并替换。已有副本、数字图标设置及账号文件会保留。
 
 ## 在应用内升级
 
@@ -26,6 +26,8 @@ beta.4 及更早版本没有内置更新器，需要到 [GitHub Releases](https:
 ## 更新范围
 
 此功能更新 **MultiApp 管理器**。已有飞书副本、序号和账号数据保持原样。管理器更新本身不会重新签名飞书副本；要更新飞书客户端版本，仍先更新官方飞书，再使用「保留数据并重建」。要应用新版图标样式，仍在副本的「图标与序号」中操作。
+
+Codex 和 DeepSeek Harness 请先更新官方原版，再退出对应副本，从 MultiApp 重新启动。已启用序号时，管理器会在启动时检查是否需要刷新程序坞图标。个人和工作配置继续保存在各自原来的目录里。
 
 更新通过 GitHub 下载，安装包会自动匹配当前 MultiApp 的架构。更新清单与下载包都进行签名验证，包在解压前校验；验证失败会停止安装。
 
